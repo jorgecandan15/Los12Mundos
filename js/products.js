@@ -18,7 +18,7 @@ window.L12M_CONFIG = {
   // Descuento automático por volumen (pon 0 para desactivar)
   bulkDiscount: { minBoxes: 5, percent: 10 },
   freeShippingFrom: 120, // € (pon 0 para ocultar el aviso)
-  // 🤖 Chat de soporte con IA: URL del Worker de Cloudflare (ver worker/README.md).
+  // 🤖 Chat de soporte con IA gratis: URL del Worker de Cloudflare (ver worker/README.md).
   // Vacío = el chat funciona en "modo básico" (respuestas automáticas sin IA).
   chatEndpoint: "",
 };

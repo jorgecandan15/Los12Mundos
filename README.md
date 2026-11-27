@@ -42,6 +42,6 @@ No hay pago online: el carrito ("Mi pedido") genera un mensaje con las cajas, ca
 Abajo a la derecha hay un chat con el asistente **Mundi** (`js/chat.js`).
 
 - **Modo básico** (por defecto): responde automáticamente con datos del catálogo (cajas por mes o tema, precios, cómo pedir, contacto).
-- **Modo IA**: responde con Claude. Necesita un pequeño servidor gratuito en Cloudflare que guarda la clave de la API en secreto. Sigue los pasos de [`worker/README.md`](worker/README.md) y pon la dirección que te dé en `chatEndpoint` (en `js/products.js`).
+- **Modo IA (gratis)**: responde con la IA gratuita de Cloudflare (Workers AI), sin clave de API ni tarjeta. Sigue los pasos de [`worker/README.md`](worker/README.md) y pon la dirección que te dé en `chatEndpoint` (en `js/products.js`).
 
-Si la IA falla, el chat vuelve solo al modo básico.
+Si la IA falla o se acaba la cuota gratis del día, el chat vuelve solo al modo básico. No se cobra nada.

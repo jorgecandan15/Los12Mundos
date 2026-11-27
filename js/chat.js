@@ -2,7 +2,7 @@
    LOS 12 MUNDOS · chat de soporte "Mundi"
    ---------------------------------------------------------
    - Con L12M_CONFIG.chatEndpoint configurado, responde una IA
-     (Claude) a través del Worker de Cloudflare (carpeta worker/).
+     (gratuita de Cloudflare Workers AI) a través del Worker (carpeta worker/).
    - Sin endpoint, o si la IA no responde, usa un "modo básico"
      con respuestas automáticas a partir del catálogo.
    ========================================================= */
