@@ -651,4 +651,16 @@
   initContact();
   renderCart();
   runLoader();
+
+  // API mínima para otros módulos (chat de soporte)
+  window.L12M = {
+    addToCart: (id, qty = 1, el) => byId[id] && addToCart(id, qty, el),
+    openProduct: (id) => openModal(id),
+    openCart: () => openDrawer(),
+    money,
+    img,
+    monthName: (m) => MONTHS[m] && MONTHS[m].name,
+    currentSchoolMonth,
+  };
+  document.dispatchEvent(new CustomEvent("l12m:ready"));
 })();

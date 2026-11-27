@@ -1,0 +1,12 @@
+name = "los12mundos-chat"
+main = "src/index.js"
+compatibility_date = "2026-10-01"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+# Web de la que se lee el catálogo (js/products.js) y orígenes que pueden usar el chat
+SITE_URL = "https://jorgecandan15.github.io/Los12Mundos"
+ALLOWED_ORIGINS = "https://jorgecandan15.github.io,http://localhost:8000,http://localhost:8765"
+
+# La clave de la API NO va aquí. Se guarda como secreto:
+#   npx wrangler secret put ANTHROPIC_API_KEY

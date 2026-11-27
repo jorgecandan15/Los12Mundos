@@ -36,3 +36,12 @@ Para añadir una caja nueva: sube la imagen como `assets/img/productos/mi-caja.w
 ## Cómo llegan los pedidos
 
 No hay pago online: el carrito ("Mi pedido") genera un mensaje con las cajas, cantidades, total y datos de la escuela, y lo abre en **WhatsApp** o en el **email** configurado. El formulario de caja personalizada funciona igual por email.
+
+## Chat de soporte (Mundi)
+
+Abajo a la derecha hay un chat con el asistente **Mundi** (`js/chat.js`).
+
+- **Modo básico** (por defecto): responde automáticamente con datos del catálogo (cajas por mes o tema, precios, cómo pedir, contacto).
+- **Modo IA**: responde con Claude. Necesita un pequeño servidor gratuito en Cloudflare que guarda la clave de la API en secreto. Sigue los pasos de [`worker/README.md`](worker/README.md) y pon la dirección que te dé en `chatEndpoint` (en `js/products.js`).
+
+Si la IA falla, el chat vuelve solo al modo básico.
