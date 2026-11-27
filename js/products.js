@@ -20,7 +20,7 @@ window.L12M_CONFIG = {
   freeShippingFrom: 120, // € (pon 0 para ocultar el aviso)
   // 🤖 Chat de soporte con IA gratis: URL del Worker de Cloudflare (ver worker/README.md).
   // Vacío = el chat funciona en "modo básico" (respuestas automáticas sin IA).
-  chatEndpoint: "",
+  chatEndpoint: "https://los12mundos-chat.jormiti22.workers.dev",
 };
 
 window.L12M_CATEGORIES = [
